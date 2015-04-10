@@ -1,3 +1,5 @@
+Information about the plugin for developers.
+
 ## Support
 
 * Support for `OpenMM` is available in the forums at: https://simtk.org/forums/viewforum.php?f=161

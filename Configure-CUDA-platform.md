@@ -6,9 +6,9 @@
 
 * Find GPU number (on spinoza the Tesla is 0) no need to rerun this
 
-        # copy deviceQuery from:
-        /usr/local/cuda/samples/1_Utilities/
-        # to home folder, in that folder run
+        # copy samples from:
+        /usr/local/cuda/
+        # to home folder, cd into 1_Utilities/deviceQuery
         make run
 
 * Set default GPU

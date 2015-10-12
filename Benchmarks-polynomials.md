@@ -6,6 +6,7 @@ Ran polynomial evaluations for a dimer of water molecules, see https://github.co
 
 Compared a direct implementation of the polynomials (1153 terms, 31 variables) and Maple generated code.
 
+Testing on Spinoza, Intel(R) Xeon(R) CPU E5640  @ 2.67GHz.
 Maple generated code is about 2x faster for energy and more than 3x faster for energy + gradients:
 
 ```

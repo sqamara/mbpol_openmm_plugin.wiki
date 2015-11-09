@@ -28,3 +28,37 @@ CUDA Direct
 CUDA Maple
  23.394607s wall, 20.230000s user + 3.160000s system = 23.390000s CPU (100.0%)
 ```
+
+### Repository with benchmark code
+
+This also has the last results and is what we sent to NVIDIA:
+
+https://github.com/paesanilab/mbpol_benchmark_polynomials
+
+## Counting pairs and triplets
+
+Sebastian created a script to count pairs and triplets taking into account cutoff:
+
+```
+256 Water:
+
+cutoff periodic
+pairs: 6139
+triplets: 2046
+
+cutoff non-periodic
+pairs: 4270
+triplets: 1400
+
+512 Water:
+
+cutoff periodic
+pairs: 28091
+triplets: 34690
+
+cutoff non-periodic
+pairs: 11013
+triplets: 4445
+```
+
+gist: https://gist.github.com/sqamara/f714e69db80f48634f00

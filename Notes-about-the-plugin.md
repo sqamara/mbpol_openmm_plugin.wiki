@@ -13,4 +13,4 @@ Information about the plugin for developers.
 
 Requirements:
 
-   conda create -n mbpol anaconda==2.4 python==3.5 gcc cmake swig=3.0.7 openmm
+    conda create -n mbpol anaconda==2.4 python==3.5 gcc cmake swig=3.0.7 openmm
